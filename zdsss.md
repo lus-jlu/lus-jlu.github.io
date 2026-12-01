@@ -422,10 +422,10 @@ reinforcement learning. 2026. (Submitted)
 - 2025.09至今，吉林大学软件学院软件工程专业，推免硕士生（导师：吕帅教授）
 - 研究方向：人工智能、机器学习
 
-## 【学术论文】在国内外期刊和会议上发表学术论文0篇，在审学术论文3篇。
+## 【学术论文】在国内外期刊和会议上发表学术论文1篇，在审学术论文2篇。
 1. Gong Jincheng, Hou Zhibin, **Jiang Wenkang**, Lü Shuai\*. Divergence beacons: Neighborhood-aware active selection and propagation for active source-free domain adaptation. 2026. (Submitted)
-2. Lian Xiaoyu, **Jiang Wenkang**, Fang Wensi, Lü Shuai\*. ProFuse: Probing modality dominance for directed feature infusion in domain generalizable cross-modal 3D semantic segmentation. 2026. (Submitted)
-3. Lian Xiaoyu, **Jiang Wenkang**, Fang Wensi, Lü Shuai\*. GReCon: Reconstructing geometric representations for generalizable 3D semantic segmentation. 2026. (Submitted)
+2. Lian Xiaoyu, **Jiang Wenkang**, Fang Wensi, Lü Shuai\*. GReCon: Reconstructing geometric representations for generalizable 3D semantic segmentation. 2026. (Submitted)
+3. Lian Xiaoyu, **Jiang Wenkang**, Fang Wensi, Lü Shuai\*. ProFuse: Probing modality dominance for directed feature infusion in domain generalizable cross-modal 3D semantic segmentation. In: **Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI 2027)**, Montreal, Canada, February 16-23, 2027. **(CCF推荐A类会议)**
 
 ## 【荣誉奖励】
 - 2021-2022学年，新疆维吾尔自治区人民政府励志奖学金
