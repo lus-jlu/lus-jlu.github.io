@@ -8,7 +8,7 @@
 
 现任中国计算机学会理论计算机科学专业委员会执行委员、中国计算机学会形式化方法专业委员会执行委员、中国计算机学会教育专业委员会执行委员、中国计算机学会高级会员、吉林省计算机学会理事。曾任中国人工智能学会机器博弈专业委员会委员。现任吉林大学XCPC集训队总教练、吉林大学软件工程专业负责人、吉林大学研究生培养指导委员会软件学院分委员会委员、ICPC国际大学生程序设计竞赛（吉林大学）竞赛负责人、蓝桥杯全国大学生软件和信息技术大赛（吉林大学）竞赛负责人、CCPC中国大学生程序设计竞赛（吉林大学）竞赛负责人、百度之星程序设计大赛（吉林大学）竞赛负责人。曾任吉林大学软件学院教学委员会委员、吉林大学计算机科学与技术学院学术委员会秘书。
 
-主要研究领域为人工智能、机器学习与数据挖掘，主要侧重迁移学习、强化学习。主持国家自然科学基金项目等科研项目13项，参加科研项目29项。在AAAI、IJCAI、MM、NeurIPS、SIGIR、Information Processing and Management、Information Sciences、Neural Networks、Pattern Recognition、Expert Systems with Applications、Knowledge-Based Systems、计算机学报、软件学报、计算机研究与发展、电子学报等国内外期刊和会议上发表学术论文154篇，其中：SCI和EI检索学术论文123篇。荣获全国商业科技进步一等奖3项、二等奖1项，吉林省自然科学二等奖1项，吉林省科学技术进步三等奖2项。
+主要研究领域为人工智能、机器学习与数据挖掘，主要侧重迁移学习、强化学习。主持国家自然科学基金项目等科研项目13项，参加科研项目29项。在AAAI、IJCAI、MM、NeurIPS、SIGIR、Information Processing and Management、Information Sciences、Neural Networks、Pattern Recognition、Expert Systems with Applications、Knowledge-Based Systems、计算机学报、软件学报、计算机研究与发展、电子学报等国内外期刊和会议上发表学术论文155篇，其中：SCI和EI检索学术论文124篇。荣获全国商业科技进步一等奖3项、二等奖1项，吉林省自然科学二等奖1项，吉林省科学技术进步三等奖2项。
 
 现任国家精品课程、国家级精品资源共享课、国家精品在线开放课程、国家级一流本科课程《高级语言程序设计》和国家级一流本科课程《程序设计基础》教学团队实践负责人，《人工智能基础》/《人工智能引论》教学团队负责人，主要承担《程序设计基础》/《高级语言程序设计》、《人工智能基础》/《人工智能引论》等课程的教学工作。参加国家级教学改革项目4项，省部级教学改革项目2项，校级教学改革项目10项。在计算机教育上发表教研论文9篇。荣获校级教学成果一等奖2项、二等奖1项。荣获吉林大学“三育人”先进个人，吉林大学本科课堂教学质量卓越奖1次、优秀奖2次，吉林大学优秀班主任。
 
@@ -112,7 +112,7 @@
 34. 技术开发项目：无线电管理领域知识库数据录入及测试
 35. 技术开发项目：山西省监测站管理与覆盖分析系统
 
-## 【科研论文】在AAAI、IJCAI、MM、NeurIPS、SIGIR、Information Processing and Management、Information Sciences、Neural Networks、Pattern Recognition、Expert Systems with Applications、Knowledge-Based Systems、计算机学报、软件学报、计算机研究与发展、电子学报等国内外期刊和会议上发表学术论文154篇，其中：SCI和EI检索学术论文123篇。
+## 【科研论文】在AAAI、IJCAI、MM、NeurIPS、SIGIR、Information Processing and Management、Information Sciences、Neural Networks、Pattern Recognition、Expert Systems with Applications、Knowledge-Based Systems、计算机学报、软件学报、计算机研究与发展、电子学报等国内外期刊和会议上发表学术论文155篇，其中：SCI和EI检索学术论文124篇。
 
 DBLP：<A href="https://dblp.org/pid/27/10828-1" target="_blank">Shuai Lü 0001 (aka: Shuai Lu 0001, Shuai Lv 0001)</A>
 
@@ -127,7 +127,7 @@ ORCID：<A href="https://orcid.org/0000-0002-8081-4498" target="_blank">0000-000
 4. Wu Hao, Li Songlin, Xiao Wei, Zhong Taihong, **Lü Shuai\***. Offline-to-online reinforcement learning with triple-intensity policy constraints. **Information Processing and Management**, 2027, 64(1): 105035. **(中科院1区TOP期刊, CCF推荐B类期刊, SCI, 目前IF: 8.1)**
 5. Wu Hao, Zhang Shunhao, **Lü Shuai\***. Optimistic Q-value adaptation for offline-to-online reinforcement learning. In: **Proceedings of the 40th Annual Conference on Neural Information Processing Systems (NeurIPS 2026)**, Sydney, Australia, December 6-12, 2026. **(CCF推荐A类会议)**
 6. Zhang Xiaodan, Fang Wensi, Tan Lei, **Lü Shuai\***. AutoVote: Adaptive learning rate modulation for continual test-time adaptation via sensitivity voting. In: **Proceedings of the 34th ACM International Conference on Multimedia (MM 2026)**, Rio de Janeiro, Brazil, November 10–14, 2026, 14887–14895. **(CCF推荐A类会议)** <A href="https://dl.acm.org/doi/10.1145/3767308.3836523" target="_blank">【原文链接】</A>
-7. Tan Lei, Guo Dong, Fang Wensi, Li Guixiang, Yuan Jianhui, Zhang Xiaodan, Li Jingyao\*, **Lü Shuai\***. Divide and correct: Alternating normalization and prototype alignment for continual test-time adaptation. In: **Proceedings of the 34th ACM International Conference on Multimedia (MM 2026)**, Rio de Janeiro, Brazil, November 10–14, 2026, 9373–9381. **(CCF推荐A类会议)** <A href="https://dl.acm.org/doi/10.1145/3767308.3835919" target="_blank">【原文链接】</A>
+7. Tan Lei, Guo Dong, Fang Wensi, Li Guixiang, Yuan Jianhui, Zhang Xiaodan, Li Jingyao\*, **Lü Shuai\***. Divide and correct: Alternating normalization and prototype alignment for continual test-time adaptation. In: **Proceedings of the 34th ACM International Conference on Multimedia (MM 2026)**, Rio de Janeiro, Brazil, November 10-14, 2026, 9373-9381. **(CCF推荐A类会议)** <A href="https://dl.acm.org/doi/10.1145/3767308.3835919" target="_blank">【原文链接】</A>
 8. Li Jingyao, Li Zhanshan, **Lü Shuai\***. Dual-order cross-modal fusion with increment-decrement guidance for composed image retrieval. In: **Proceedings of the 34th ACM International Conference on Multimedia (MM 2026)**, Rio de Janeiro, Brazil, November 10–14, 2026, 4787–4796. **(CCF推荐A类会议)** <A href="https://dl.acm.org/doi/10.1145/3767308.3835668" target="_blank">【原文链接】</A>
 9. Li Jingyao, Li Zhanshan, **Lü Shuai\***. Target self-guided framework for unsupervised domain adaptation. **Pattern Recognition**, 2026, 177: 113390. **(中科院1区TOP期刊, CCF推荐B类期刊, SCI, 目前IF: 9.1)**
 10. Fang Wensi, Zhang Xiaodan, Lian Xiaoyu, Li Qiang, **Lü Shuai\***. Selective constraint learning for unsupervised cross-domain image retrieval. In: **Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR 2026)**, Melbourne, Australia, July 20-24, 2026, 313-323. **(CCF推荐A类会议)** <A href="https://dl.acm.org/doi/10.1145/3805712.3809609" target="_blank">【原文链接】</A>
@@ -186,28 +186,27 @@ ORCID：<A href="https://orcid.org/0000-0002-8081-4498" target="_blank">0000-000
 目前尚处于评审阶段的学术论文：
 1. Li Guixiang, Fang Wensi, Tan Lei, **Lü Shuai\***. Mixed-probability guided instance contrastive learning for source-free domain adaptation. 2026. (Submitted)
 2. Gong Jincheng, Hou Zhibin, Jiang Wenkang, **Lü Shuai\***. Divergence beacons: Neighborhood-aware active selection and propagation for active source-free domain adaptation. 2026. (Submitted)
-3. Lian Xiaoyu, Jiang Wenkang, Fang Wensi, **Lü Shuai\***. ProFuse: Probing modality dominance for directed feature infusion in domain generalizable cross-modal 3D semantic segmentation. 2026. (Submitted)
-4. Fang Wensi, Lian Xiaoyu, Zhang Xiaodan, Li Qiang, **Lü Shuai\***. TADA: Text-anchored domain alignment for unsupervised cross-domain image retrieval. 2026. (Submitted)
-5. Liu Xuejie, Hou Zhibin, **Lü Shuai\***. When Gaussian cache heads distort confidence: A mechanistic diagnosis of calibration collapse in vision-language test-time adaptation. 2026. (Submitted)
-6. Sun Genghao, **Lü Shuai\***, Zhou Wenbo\*. Meta-balanced state correction: A bi-level optimization framework for adaptive offline reinforcement learning. 2026. (Submitted)
-7. Zhong Jinyun, Zhang Shunhao, Li Qianlong, **Lü Shuai\***. Selective out-of-distribution state correction via behavior density in offline reinforcement learning. 2026. (Submitted)
-8. Tan Lei, Guo Dong, Li Guixiang, **Lü Shuai\***. Learn from the recent: Test-time adaptation of vision-language models via distribution-aware calibration and temporal retrieval. 2026. (Submitted)
-9. Zhang Xiaodan, Chang Yu, Fang Wensi, **Lü Shuai\***. Dual use of active samples for stable test-time adaptation under dynamic shifts. 2026. (Submitted)
-10. Lian Xiaoyu, Jiang Wenkang, Fang Wensi, **Lü Shuai\***. GReCon: Reconstructing geometric representations for generalizable 3D semantic segmentation. 2026. (Submitted)
-11. Li Jingyao, Li Zhanshan, **Lü Shuai\***. Dual-granularity queries: A simple yet effective framework for zero-shot composed image retrieval. 2026. (Submitted)
-12. Zhang Tao, Zhu Yungang, Zhang Shunhao, Chen Huangyang, Zhou Wenbo, **Lü Shuai\***. SEBDC: Structured exploration with behavior density constraints for offline-to-online reinforcement learning. 2026. (Submitted)
-13. Chen Huangyang, Chen Juan, Zhang Tao, Sun Genghao, **Lü Shuai\***, Zhou Wenbo\*. Trust-domain-based policy regularization in offline reinforcement learning. 2026. (Submitted)
-14. Sun Genghao, Chen Huangyang, **Lü Shuai\***, Zhou Wenbo\*. AQHA: Accurate Q-value estimation and high-quality action imitation in offline reinforcement learning. 2026. (Submitted)
-15. Zhang Tao, Zhu Yungang, Chen Huangyang, Wu Hao, Xiao Wei, **Lü Shuai\***, Zhou Wenbo\*. Efficient and stable offline-to-online reinforcement learning via heterogeneous policy transfer. 2026. (Submitted)
-16. Liu Xuejie, Zhang Shunhao, Zhong Jinyun, Wu Hao, **Lü Shuai\***. Dual uncertainty regularization for offline reinforcement learning. 2026. (Submitted)
-17. Liu Xuejie, Zhang Shunhao, Wu Hao, Hou Zhibin, **Lü Shuai\***, Zhou Wenbo\*. Non-parametric behavior policy density estimation for offline reinforcement learning. 2026. (Submitted)
-18. Wu Hao, **Lü Shuai**, Zhang Shunhao, Chen Huangyang, Zhang Tao, Zhou Wenbo\*, Li Jingyao\*. UDPBC: Uncertainty-guided dual-perspective behavior cloning for offline-to-online reinforcement learning. 2026. (Submitted)
-19. Xiao Wei, **Lü Shuai**, Zhang Tao, Chen Huangyang, Li Jingyao\*, Zhou Wenbo\*. Q-bounded and adaptive Q-value constraints for offline-to-online reinforcement learning. 2026. (Submitted)
-20. Yuan Jianhui, **Lü Shuai**, Zhang Xinyu, Li Guixiang, Tan Lei, Li Jingyao\*, Zhou Wenbo\*. GRACE: Enhancing source-free universal domain adaptation via gradient-aware contrastive learning and entropy-aware alignment. 2026. (Submitted)
-21. Li Songlin, **Lü Shuai**, Wu Hao, Chen Huangyang, Zhou Wenbo\*, Li Jingyao\*. Anchor-based perturbation-driven exploration for offline-to-online reinforcement learning. 2026. (Submitted)
-22. Li Jingyao, Li Zhanshan, **Lü Shuai\***. Domain adaptive hashing retrieval via frequency-based mixup and cross-space collaboration. 2026. (Submitted)
-23. Li Jingyao, Li Zhanshan, **Lü Shuai\***. Unsupervised domain adaptation via multiple VLM-assisted strategies: Pseudo-labeling, dual prompting and representation decomposition. 2026. (Submitted)
-24. Xiao Wei, Li Songlin, An Daolong, Wu Hao, Zhang Xiaodan, **Lü Shuai\***. Corrected critic and adaptive constraint for offline-to-online reinforcement learning. 2026. (Submitted)
+3. Fang Wensi, Lian Xiaoyu, Zhang Xiaodan, Li Qiang, **Lü Shuai\***. TADA: Text-anchored domain alignment for unsupervised cross-domain image retrieval. 2026. (Submitted)
+4. Liu Xuejie, Hou Zhibin, **Lü Shuai\***. When Gaussian cache heads distort confidence: A mechanistic diagnosis of calibration collapse in vision-language test-time adaptation. 2026. (Submitted)
+5. Sun Genghao, **Lü Shuai\***, Zhou Wenbo\*. Meta-balanced state correction: A bi-level optimization framework for adaptive offline reinforcement learning. 2026. (Submitted)
+6. Zhong Jinyun, Zhang Shunhao, Li Qianlong, **Lü Shuai\***. Selective out-of-distribution state correction via behavior density in offline reinforcement learning. 2026. (Submitted)
+7. Tan Lei, Guo Dong, Li Guixiang, **Lü Shuai\***. Learn from the recent: Test-time adaptation of vision-language models via distribution-aware calibration and temporal retrieval. 2026. (Submitted)
+8. Zhang Xiaodan, Chang Yu, Fang Wensi, **Lü Shuai\***. Dual use of active samples for stable test-time adaptation under dynamic shifts. 2026. (Submitted)
+9. Lian Xiaoyu, Jiang Wenkang, Fang Wensi, **Lü Shuai\***. GReCon: Reconstructing geometric representations for generalizable 3D semantic segmentation. 2026. (Submitted)
+10. Li Jingyao, Li Zhanshan, **Lü Shuai\***. Dual-granularity queries: A simple yet effective framework for zero-shot composed image retrieval. 2026. (Submitted)
+11. Zhang Tao, Zhu Yungang, Zhang Shunhao, Chen Huangyang, Zhou Wenbo, **Lü Shuai\***. SEBDC: Structured exploration with behavior density constraints for offline-to-online reinforcement learning. 2026. (Submitted)
+12. Chen Huangyang, Chen Juan, Zhang Tao, Sun Genghao, **Lü Shuai\***, Zhou Wenbo\*. Trust-domain-based policy regularization in offline reinforcement learning. 2026. (Submitted)
+13. Sun Genghao, Chen Huangyang, **Lü Shuai\***, Zhou Wenbo\*. AQHA: Accurate Q-value estimation and high-quality action imitation in offline reinforcement learning. 2026. (Submitted)
+14. Zhang Tao, Zhu Yungang, Chen Huangyang, Wu Hao, Xiao Wei, **Lü Shuai\***, Zhou Wenbo\*. Efficient and stable offline-to-online reinforcement learning via heterogeneous policy transfer. 2026. (Submitted)
+15. Liu Xuejie, Zhang Shunhao, Zhong Jinyun, Wu Hao, **Lü Shuai\***. Dual uncertainty regularization for offline reinforcement learning. 2026. (Submitted)
+16. Liu Xuejie, Zhang Shunhao, Wu Hao, Hou Zhibin, **Lü Shuai\***, Zhou Wenbo\*. Non-parametric behavior policy density estimation for offline reinforcement learning. 2026. (Submitted)
+17. Wu Hao, **Lü Shuai**, Zhang Shunhao, Chen Huangyang, Zhang Tao, Zhou Wenbo\*, Li Jingyao\*. UDPBC: Uncertainty-guided dual-perspective behavior cloning for offline-to-online reinforcement learning. 2026. (Submitted)
+18. Xiao Wei, **Lü Shuai**, Zhang Tao, Chen Huangyang, Li Jingyao\*, Zhou Wenbo\*. Q-bounded and adaptive Q-value constraints for offline-to-online reinforcement learning. 2026. (Submitted)
+19. Yuan Jianhui, **Lü Shuai**, Zhang Xinyu, Li Guixiang, Tan Lei, Li Jingyao\*, Zhou Wenbo\*. GRACE: Enhancing source-free universal domain adaptation via gradient-aware contrastive learning and entropy-aware alignment. 2026. (Submitted)
+20. Li Songlin, **Lü Shuai**, Wu Hao, Chen Huangyang, Zhou Wenbo\*, Li Jingyao\*. Anchor-based perturbation-driven exploration for offline-to-online reinforcement learning. 2026. (Submitted)
+21. Li Jingyao, Li Zhanshan, **Lü Shuai\***. Domain adaptive hashing retrieval via frequency-based mixup and cross-space collaboration. 2026. (Submitted)
+22. Li Jingyao, Li Zhanshan, **Lü Shuai\***. Unsupervised domain adaptation via multiple VLM-assisted strategies: Pseudo-labeling, dual prompting and representation decomposition. 2026. (Submitted)
+23. Xiao Wei, Li Songlin, An Daolong, Wu Hao, Zhang Xiaodan, **Lü Shuai\***. Corrected critic and adaptive constraint for offline-to-online reinforcement learning. 2026. (Submitted)
 
 注：按照国际惯例，*表示通讯作者。
 
