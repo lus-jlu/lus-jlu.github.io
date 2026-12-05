@@ -402,7 +402,7 @@ reinforcement learning. 2026. (Submitted)
 - 2017.09-2021.06，山西大学数学科学学院信息与计算科学专业，本科生
 - 2021.09-2024.06，吉林大学计算机科学与技术学院计算机科学与技术专业，硕士生（导师：吕帅副教授）
 - 研究方向：人工智能、机器学习
-- 毕业去向：[西安] XXXX大学教师
+- 毕业去向：[西安] XX大学教师
 
 ## 【学术论文和发明专利】在国内外期刊和会议上发表学术论文1篇，授权发明专利1项。
 1. Zhong Taihong, Han Shuai, Zhang Yushu, **Long Zehong**, Lü Shuai\*, Wu Junhong. TATRC: Triple actor-critic structure with regularization for better performance. **Information Processing and Management**, 2026, 63(2): 104452. **(中科院1区TOP期刊, CCF推荐B类期刊, SCI, 目前IF: 8.1)**
