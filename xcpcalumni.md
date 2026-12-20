@@ -24,7 +24,7 @@
 
 |序|学号/姓名|学院/专业|2025-2026|2026-2027|2027-2028|2028-2029|历史战绩
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:
-|1|19251011<BR>栗铭远|计算机科学与技术学院<BR>理科试验班（唐敖庆计算机班）|🥈ICPC沈阳|🥇ICPC西安<BR>🥇CCPC乐山<BR>🥈CCPC荆州|||2🥇2🥈0🥉
+|1|19251011<BR>栗铭远|计算机科学与技术学院<BR>理科试验班（唐敖庆计算机班）|🥈ICPC沈阳|🥇ICPC西安<BR>🥇CCPC乐山<BR>🥈CCPC荆州<BR>🥇ICPC南昌|||3🥇2🥈0🥉
 |2|55250714<BR>张力文|计算机科学与技术学院<BR>理科试验班（唐敖庆计算机班）|🥈ICPC南京<BR>🥈CCPC济南<BR>🥈ICPC上海<BR>🥈CCPC重庆|🥈CCPC长春<BR>🥈ICPC武汉<BR>🥉CCPC乐山|||0🥇6🥈1🥉
 |3|21251112<BR>刘子涵|计算机科学与技术学院<BR>理科试验班（唐敖庆计算机班）|/|🥈CCPC长春<BR>🥈ICPC武汉<BR>🥉CCPC乐山|||0🥇2🥈1🥉
 |4|40250304<BR>于翔|计算机科学与技术学院<BR>理科试验班（唐敖庆计算机班）|🥈ICPC沈阳|🥈ICPC武汉|||0🥇2🥈0🥉
@@ -41,8 +41,8 @@
 
 |序|学号/姓名|学院/专业|2024-2025|2025-2026|2026-2027|2027-2028|历史战绩
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:
-|1|21241614<BR>徐梓博|计算机科学与技术学院<BR>理科试验班（唐敖庆计算机班）|🥈CCPC济南<BR>🥈ICPC杭州<BR>🥈CCPC郑州<BR>🥇ICPC昆明|🥇ICPC武汉<BR>🥇CCPC济南<BR>🥇CCPC郑州<BR>🥇ICPC香港<BR>🥇ICPC东亚区决赛|🥇ICPC武汉<BR>🥇CCPC乐山<BR>🥇CCPC厦门||9🥇3🥈0🥉
-|2|55241008<BR>席乐媛（女）|计算机科学与技术学院<BR>理科试验班（唐敖庆计算机班）|🥈CCPC济南<BR>🥇CCPC女生专场<BR>🥈ICPC杭州<BR>🥈CCPC郑州<BR>🥇ICPC昆明|🥉ICPC西安<BR>🥇CCPC女生专场<BR>🥉CCPC哈尔滨<BR>🥈ICPC沈阳<BR>🥉CCPC郑州|🥇ICPC西安<BR>🥈CCPC女生专场<BR>🥇CCPC乐山<BR>🥈CCPC荆州||5🥇6🥈3🥉
+|1|21241614<BR>徐梓博|计算机科学与技术学院<BR>理科试验班（唐敖庆计算机班）|🥈CCPC济南<BR>🥈ICPC杭州<BR>🥈CCPC郑州<BR>🥇ICPC昆明|🥇ICPC武汉<BR>🥇CCPC济南<BR>🥇CCPC郑州<BR>🥇ICPC香港<BR>🥇ICPC东亚区决赛|🥇ICPC武汉<BR>🥇CCPC乐山<BR>🥇CCPC厦门<BR>🥇ICPC南昌||10🥇3🥈0🥉
+|2|55241008<BR>席乐媛（女）|计算机科学与技术学院<BR>理科试验班（唐敖庆计算机班）|🥈CCPC济南<BR>🥇CCPC女生专场<BR>🥈ICPC杭州<BR>🥈CCPC郑州<BR>🥇ICPC昆明|🥉ICPC西安<BR>🥇CCPC女生专场<BR>🥉CCPC哈尔滨<BR>🥈ICPC沈阳<BR>🥉CCPC郑州|🥇ICPC西安<BR>🥈CCPC女生专场<BR>🥇CCPC乐山<BR>🥈CCPC荆州<BR>🥇ICPC南昌||6🥇6🥈3🥉
 |3|06240722<BR>王宗凡<BR>[现2025级]|计算机科学与技术学院<BR>计算机科学与技术|🥉ICPC南京<BR>🥇CCPC郑州<BR>🥈ICPC昆明|🥈ICPC南京<BR>🥈CCPC济南<BR>🥈ICPC上海<BR>🥈CCPC重庆|🥈CCPC长春<BR>🥇ICPC沈阳<BR>🥈CCPC厦门<BR>🥇ICPC上海||3🥇7🥈1🥉
 |4|21241416<BR>欧阳承风|计算机科学与技术学院<BR>物联网工程|/|🥉ICPC西安<BR>🥉CCPC哈尔滨<BR>🥈ICPC沈阳<BR>🥉CCPC郑州|🥈CCPC长春<BR>🥇ICPC沈阳<BR>🥈CCPC厦门<BR>🥇ICPC上海||2🥇3🥈3🥉
 |5|17240426<BR>张健哲|软件学院<BR>软件工程|/|🥈ICPC武汉<BR>🥉ICPC南京<BR>🥈CCPC济南<BR>🥉CCPC重庆|🥉ICPC成都<BR>🥉CCPC荆州<BR>🥈ICPC上海||0🥇3🥈4🥉
@@ -61,8 +61,8 @@
 
 |序|学号/姓名|学院/专业|2023-2024|2024-2025|2025-2026|2026-2027|历史战绩
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:
-|1|17231020<BR>于之航|计算机科学与技术学院<BR>理科试验班（唐敖庆计算机班）|🥇CCPC秦皇岛<BR>🥈ICPC南京<BR>🥇CCPC深圳<BR>🥇ICPC杭州<BR>🥈ICPC东亚区决赛|🥇CCPC哈尔滨<BR>🥇CCPC济南<BR>🥈ICPC沈阳<BR>🥇ICPC香港<BR>🥇CCPC总决赛|🥇ICPC武汉<BR>🥇CCPC济南<BR>🥇CCPC郑州<BR>🥇ICPC香港<BR>🥇ICPC东亚区决赛|🥇ICPC武汉<BR>🥇CCPC乐山<BR>🥇CCPC厦门|15🥇3🥈0🥉
-|2|21230522<BR>陈鹏旭|计算机科学与技术学院<BR>理科试验班（唐敖庆计算机班）|🥇CCPC秦皇岛<BR>🥈ICPC西安<BR>🥈ICPC合肥<BR>🥈ICPC东亚区决赛|🥉ICPC南京<BR>🥇CCPC郑州<BR>🥈ICPC昆明<BR>🥇CCPC总决赛|🥇ICPC武汉<BR>🥇CCPC济南<BR>🥇CCPC郑州<BR>🥇ICPC香港<BR>🥇ICPC东亚区决赛|🥇ICPC武汉<BR>🥇CCPC乐山<BR>🥇CCPC厦门|11🥇4🥈1🥉
+|1|17231020<BR>于之航|计算机科学与技术学院<BR>理科试验班（唐敖庆计算机班）|🥇CCPC秦皇岛<BR>🥈ICPC南京<BR>🥇CCPC深圳<BR>🥇ICPC杭州<BR>🥈ICPC东亚区决赛|🥇CCPC哈尔滨<BR>🥇CCPC济南<BR>🥈ICPC沈阳<BR>🥇ICPC香港<BR>🥇CCPC总决赛|🥇ICPC武汉<BR>🥇CCPC济南<BR>🥇CCPC郑州<BR>🥇ICPC香港<BR>🥇ICPC东亚区决赛|🥇ICPC武汉<BR>🥇CCPC乐山<BR>🥇CCPC厦门<BR>🥇ICPC南昌|16🥇3🥈0🥉
+|2|21230522<BR>陈鹏旭|计算机科学与技术学院<BR>理科试验班（唐敖庆计算机班）|🥇CCPC秦皇岛<BR>🥈ICPC西安<BR>🥈ICPC合肥<BR>🥈ICPC东亚区决赛|🥉ICPC南京<BR>🥇CCPC郑州<BR>🥈ICPC昆明<BR>🥇CCPC总决赛|🥇ICPC武汉<BR>🥇CCPC济南<BR>🥇CCPC郑州<BR>🥇ICPC香港<BR>🥇ICPC东亚区决赛|🥇ICPC武汉<BR>🥇CCPC乐山<BR>🥇CCPC厦门<BR>🥇ICPC南昌|12🥇4🥈1🥉
 |3|55230617<BR>陈俊甫|计算机科学与技术学院<BR>理科试验班（唐敖庆计算机班）|🥇CCPC秦皇岛<BR>🥈ICPC南京<BR>🥇CCPC深圳<BR>🥇ICPC杭州<BR>🥈ICPC东亚区决赛|🥇CCPC哈尔滨<BR>🥇CCPC济南<BR>🥈ICPC沈阳<BR>🥇ICPC香港|/|/|6🥇3🥈
 |4|13230320<BR>王一丁|计算机科学与技术学院<BR>理科试验班（唐敖庆计算机班）|🥇CCPC秦皇岛<BR>🥈ICPC南京<BR>🥇CCPC深圳<BR>🥇ICPC杭州<BR>🥈ICPC东亚区决赛|🥇CCPC哈尔滨<BR>🥇CCPC济南<BR>🥈ICPC沈阳<BR>🥇ICPC香港|/|/|6🥇3🥈
 |5|23230119<BR>王天泽|计算机科学与技术学院<BR>理科试验班（唐敖庆计算机班）|🥇CCPC秦皇岛<BR>🥈ICPC西安<BR>🥈ICPC合肥<BR>🥈ICPC东亚区决赛|🥉ICPC南京<BR>🥇CCPC郑州<BR>🥈ICPC昆明<BR>🥇CCPC总决赛|/|/|3🥇4🥈1🥉
@@ -86,7 +86,7 @@
 
 |序|学号/姓名|学院/专业|2022-2023|2023-2024|2024-2025|2025-2026|2026-2027|历史战绩
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:
-|1|55220505<BR>邱天（女）|软件学院<BR>工科试验班（软件工程）|/|🥉ICPC杭州|🥈CCPC哈尔滨<BR>🥇CCPC女生专场<BR>🥉ICPC昆明<BR>🥈ICPC香港|🥇ICPC西安<BR>🥇CCPC女生专场<BR>🥉CCPC哈尔滨<BR>🥈ICPC上海<BR>🥉CCPC重庆<BR>🥉ICPC东亚区决赛|🥇ICPC西安|4🥇3🥈5🥉
+|1|55220505<BR>邱天（女）|软件学院<BR>工科试验班（软件工程）|/|🥉ICPC杭州|🥈CCPC哈尔滨<BR>🥇CCPC女生专场<BR>🥉ICPC昆明<BR>🥈ICPC香港|🥇ICPC西安<BR>🥇CCPC女生专场<BR>🥉CCPC哈尔滨<BR>🥈ICPC上海<BR>🥉CCPC重庆<BR>🥉ICPC东亚区决赛|🥇ICPC西安<BR>🥇ICPC南昌|5🥇3🥈5🥉
 |2|13220531<BR>孔泉智|计算机科学与技术学院<BR>理科试验班（唐敖庆计算机班）|/|🥉CCPC深圳<BR>🥉ICPC杭州|🥈CCPC济南<BR>🥈ICPC杭州<BR>🥈CCPC郑州<BR>🥇ICPC昆明|🥇ICPC西安<BR>🥉CCPC哈尔滨<BR>🥈ICPC上海<BR>🥉CCPC重庆<BR>🥉ICPC东亚区决赛|/|2🥇4🥈5🥉
 |3|21221327<BR>赵星宇|计算机科学与技术学院<BR>网络空间安全|/|🥉CCPC秦皇岛|🥈ICPC南京|🥇ICPC西安<BR>🥉CCPC哈尔滨<BR>🥈ICPC上海<BR>🥉CCPC重庆<BR>🥉ICPC东亚区决赛|/|1🥇2🥈4🥉
 |4|20220826<BR>苏睿杰|通信工程学院<BR>通信工程|/|🥉ICPC杭州|🥈CCPC哈尔滨<BR>🥉ICPC昆明<BR>🥈ICPC香港|/|/|2🥈2🥉
